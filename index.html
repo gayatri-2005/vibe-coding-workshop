@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Runner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="startScreen">
+        <h1>Neon Runner</h1>
+        <button id="startButton">Start</button>
+    </div>
+    <canvas id="gameCanvas" style="display: none;"></canvas>
+    <div id="gameOverScreen">
+        <h1>Game Over</h1>
+        <p>Your score: <span id="finalScore"></span></p>
+        <button id="retryButton">Retry</button>
+    </div>
+    <audio id="backgroundMusic" src="https://inaudio.org/wp-content/uploads/2025/09/Infraction-MOKKA-Hole-pr.mp3" loop></audio>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+
+canvas {
+    display: block;
+}
+
+#startScreen {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+#startScreen h1 {
+    font-size: 50px;
+}
+
+#startButton {
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #00ff00;
+    border: none;
+    cursor: pointer;
+}
+
+#gameOverScreen {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+#gameOverScreen h1 {
+    font-size: 50px;
+}
+
+#gameOverScreen p {
+    font-size: 30px;
+}
+
+#retryButton {
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #00ff00;
+    border: none;
+    cursor: pointer;
+}
